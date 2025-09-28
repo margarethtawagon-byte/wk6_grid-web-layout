@@ -12,14 +12,13 @@ html {
 
 .grid-container {
     display: grid;
-    grid-template-areas: 
-        'box1 box1 box1 box2 box2 box2'
-        'box1 box1 box1 box3 box3 box3'
-        'box1 box1 box1 box3 box3 box3'
-        'box4 box4 box4 box4 box4 box4';
-    grid-template-rows: auto 1fr auto;
+  grid-template-areas: 
+    'box1 box2'
+    'box1 box3'
+    'box4 box4';
+  grid-template-columns: 1fr 1fr;         
+  grid-template-rows: 1fr 1fr auto;  
     gap: 2px;
-    
     padding: 2px;
     height: 100vh;
 }
